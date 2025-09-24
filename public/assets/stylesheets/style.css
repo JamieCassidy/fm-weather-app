@@ -1,0 +1,129 @@
+:root {
+  --neutral-900: hsl(243deg, 96%, 9%);
+  --neutral-800: hsl(243deg, 27%, 20%);
+  --neutral-700: hsl(243deg, 23%, 24%);
+  --neutral-600: hsl(243deg, 23%, 30%);
+  --neutral-300: hsl(240deg, 6%, 70%);
+  --neutral-200: hsl(250deg, 6%, 84%);
+  --neutral-0: hsl(0deg, 0%, 100%);
+  --orange: hsl(28deg, 100%, 52%);
+  --blue-500: hsl(233deg, 67%, 56%);
+  --blue-700: hsl(248deg, 70%, 36%);
+
+  --spacing-025: 2px;
+  --spacing-050: 4px;
+  --spacing-075: 6px;
+  --spacing-100: 8px;
+  --spacing-125: 10px;
+  --spacing-150: 12px;
+  --spacing-200: 16px;
+  --spacing-250: 20px;
+  --spacing-300: 24px;
+  --spacing-400: 32px;
+  --spacing-500: 40px;
+  --spacing-600: 48px;
+  --spacing-800: 64px;
+  --spacing-1000: 80px;
+  --spacing-1200: 96px;
+  --spacing-1400: 112px;
+  --spacing-1600: 128px;
+  --spacing-1800: 140px;
+
+  --radius-4: 4px;
+  --radius-6: 6px;
+  --radius-8: 8px;
+  --radius-10: 10px;
+  --radius-12: 12px;
+  --radius-16: 16px;
+  --radius-20: 20px;
+  --radius-24: 24px;
+  --radius-full: 999px;
+
+  font-family: "DM Sans", sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.2;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+.text-preset--1 {
+  font-size: 6rem;
+  font-style: italic;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.12rem;
+}
+
+.text-preset--2 {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-size: 3.25rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.text-preset--3 {
+  font-size: 2rem;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 1;
+}
+
+.text-preset--4 {
+  font-size: 1.75rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.text-preset--5 {
+  font-size: 1.25rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.text-preset--5-medium {
+  font-size: 1.25rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.text-preset--6 {
+  font-size: 1.125rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.text-preset--7 {
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.text-preset--8 {
+  font-size: 0.875rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+body {
+  background-color: var(--neutral-900);
+}
+
+h1 {
+  color: var(--neutral-0);
+}
